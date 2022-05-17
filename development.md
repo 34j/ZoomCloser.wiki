@@ -20,8 +20,9 @@ No way to get it.
 - When the window is normal or maximized
 
 1. Using System.Windows.Automation (UI Automation)
----
-"30"
+
+
+- "30"
 "" ウィンドウ
 "表示中、参加者パネルを閉じる、30参加者, Alt+U" ボタン
 "" ウィンドウ
@@ -30,25 +31,29 @@ No way to get it.
 "Zoom ミーティング" ウィンドウ
 "デスクトップ 1" ウィンドウ
 [ No Parent ]
----
-"表示中、参加者パネルを閉じる、30参加者, Alt+U" ボタン
+
+
+- "表示中、参加者パネルを閉じる、30参加者, Alt+U" ボタン
 "" ウィンドウ
 "ミーティング ツール" ウィンドウ
 "ContentLeftPanel" ウィンドウ
 "Zoom ミーティング" ウィンドウ
 "デスクトップ 1" ウィンドウ
 [ No Parent ]
----
+
+
 Below are ONLY available when participants panel is opened. 
----
-"参加者 (30)"
+
+
+- "参加者 (30)"
 "PListContainer" ウィンドウ
 "ContentRightPanel" ウィンドウ
 "Zoom ミーティング" ウィンドウ
 "デスクトップ 1" ウィンドウ
 [ No Parent ]
----
-"参加者 (30), 展開されています"
+
+
+- "参加者 (30), 展開されています"
 "" ウィンドウ
 "" ウィンドウ
 "PListContainer" ウィンドウ
@@ -59,8 +64,9 @@ Below are ONLY available when participants panel is opened.
 
 2. using user32.dll
 Below are ONLY available when participants panel is opened. 
----
-"参加者 (30)"
+
+
+- "参加者 (30)"
 "PListContainer" ウィンドウ
 "ContentRightPanel" ウィンドウ
 "Zoom ミーティング" ウィンドウ
