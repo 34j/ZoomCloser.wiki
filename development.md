@@ -15,15 +15,15 @@ We should make sure that all license text is included in the released app.
 > 3. copy translated readme.en.md to readme.md
 
 ## ILMerge
-This project uses ScreenRecorderLib, which has unsafe codes. Therefore, we need to use zeroPeKind option to merge the library.
+- This project uses ScreenRecorderLib, which has unsafe codes. Therefore, we need to use zeroPeKind option to merge the library.
 The follwing is what the MSBuild.ILMerge.Task document say, but it doesnt work and throws "Object reference not to set..." error. [Google serach](https://www.google.com/search?q=%22MSBuild.ILMerge.Task%22+%22object+reference+not%22)
-> 1. Install [MSBuild.ILMerge.Task](https://www.nuget.org/packages/MSBuild.ILMerge.Task).
-> 2. Copy %userprofile%/.nuget/packages/msbuild.ilmerge.task/2.0.0-pre501/content/ILMerge.props to ./ZoomCloser
-> 3. Replace <ILMergeAllowZeroPeKind></ILMergeAllowZeroPeKind> with <ILMergeAllowZeroPeKind>True</ILMergeAllowZeroPeKind>
-This is not working either.
-> 1. add %userprofile%\.nuget\packages\ilmerge\3.0.41\tools\net452 to %PATH%
-> 2. `ilmerge ZoomCloser.exe *.dll /zeroPeKind /out:Merged.exe`
-> 3. `Could not load assembly from the location '...ZoomCloser.exe'`
+    > 1. Install [MSBuild.ILMerge.Task](https://www.nuget.org/packages/MSBuild.ILMerge.Task).
+    > 2. Copy %userprofile%/.nuget/packages/msbuild.ilmerge.task/2.0.0-pre501/content/ILMerge.props to ./ZoomCloser
+    > 3. Replace <ILMergeAllowZeroPeKind></ILMergeAllowZeroPeKind> with <ILMergeAllowZeroPeKind>True</ILMergeAllowZeroPeKind>
+- This is not working either.
+    > 1. add %userprofile%\.nuget\packages\ilmerge\3.0.41\tools\net452 to %PATH%
+    > 2. `ilmerge ZoomCloser.exe *.dll /zeroPeKind /out:Merged.exe`
+    > 3. `Could not load assembly from the location '...ZoomCloser.exe'`
 
 
 ## How to get the number of participants from Zoom Meetings window
