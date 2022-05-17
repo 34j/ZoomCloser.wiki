@@ -20,6 +20,11 @@ The follwing is what the MSBuild.ILMerge.Task document say, but it doesnt work a
 > 1. Install [MSBuild.ILMerge.Task](https://www.nuget.org/packages/MSBuild.ILMerge.Task).
 > 2. Copy %userprofile%/.nuget/packages/msbuild.ilmerge.task/2.0.0-pre501/content/ILMerge.props to ./ZoomCloser
 > 3. Replace <ILMergeAllowZeroPeKind></ILMergeAllowZeroPeKind> with <ILMergeAllowZeroPeKind>True</ILMergeAllowZeroPeKind>
+This is not working either.
+> 1. add %userprofile%\.nuget\packages\ilmerge\3.0.41\tools\net452 to %PATH%
+> 2. `ilmerge ZoomCloser.exe *.dll /zeroPeKind /out:Merged.exe`
+> 3. `Could not load assembly from the location '...ZoomCloser.exe'`
+
 
 ## How to get the number of participants from Zoom Meetings window
 inspect.exe can be used to figure out the structure of the Zoom Meetings app.
