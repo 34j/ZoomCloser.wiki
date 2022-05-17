@@ -6,12 +6,19 @@ We should make sure that all license text is included in the released app.
 3. `dotnet-project-licenses -i ZoomCloser -u -m`
 4. fill blanks of licenses.md
 5. copy it when you build the project.
+
 ## Translating Readme
 1. Edit readme.ja.md since the project author speaks Japanese.
 2. readme.yml will do the following when you `git push origin main`:
 > 1. copy it to readme.md
 > 2. use [dephraiim/translate-readme](github.com/dephraiim/translate-readme) to translate readme.md into English, write it down to readme.en.md.
 > 3. copy translated readme.en.md to readme.md
+
+## ILMerge
+1. Install [MSBuild.ILMerge.Task](https://www.nuget.org/packages/MSBuild.ILMerge.Task).
+2. Copy %userprofile%/.nuget/packages/msbuild.ilmerge.task/2.0.0-pre501/content/ILMerge.props to ./ZoomCloser
+3. Replace <ILMergeAllowZeroPeKind></ILMergeAllowZeroPeKind> with <ILMergeAllowZeroPeKind>true</ILMergeAllowZeroPeKind>
+
 ## How to get the number of participants from Zoom Meetings window
 inspect.exe can be used to figure out the structure of the Zoom Meetings app.
 1. When the window is minimized
