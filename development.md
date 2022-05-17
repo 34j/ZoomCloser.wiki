@@ -14,15 +14,15 @@ We should make sure that all license text is included in the released app.
 > 3. copy translated readme.en.md to readme.md
 ## How to get the number of participants from Zoom Meetings window
 inspect.exe can be used to figure out the structure of the Zoom Meetings app.
-- When the window is minimized
+1. When the window is minimized
 No way to get it.
 
-- When the window is normal or maximized
+2. When the window is normal or maximized
 
    1. Using System.Windows.Automation (UI Automation)
 
 
-        - "30"
+        1. "30"
 "" ウィンドウ
 "表示中、参加者パネルを閉じる、30参加者, Alt+U" ボタン
 "" ウィンドウ
@@ -32,8 +32,7 @@ No way to get it.
 "デスクトップ 1" ウィンドウ
 [ No Parent ]
 
-
-        - "表示中、参加者パネルを閉じる、30参加者, Alt+U" ボタン
+        2. "表示中、参加者パネルを閉じる、30参加者, Alt+U" ボタン
 "" ウィンドウ
 "ミーティング ツール" ウィンドウ
 "ContentLeftPanel" ウィンドウ
@@ -42,10 +41,10 @@ No way to get it.
 [ No Parent ]
 
 
-    Below are ONLY available when participants panel is opened. 
+        Below are ONLY available when participants panel is opened. 
 
 
-        - "参加者 (30)"
+        3. "参加者 (30)"
 "PListContainer" ウィンドウ
 "ContentRightPanel" ウィンドウ
 "Zoom ミーティング" ウィンドウ
@@ -53,7 +52,7 @@ No way to get it.
 [ No Parent ]
 
 
-        - "参加者 (30), 展開されています"
+        4. "参加者 (30), 展開されています"
 "" ウィンドウ
 "" ウィンドウ
 "PListContainer" ウィンドウ
@@ -63,10 +62,8 @@ No way to get it.
 [ No Parent ]
 
    2. using user32.dll
-   Below are ONLY available when participants panel is opened. 
-
-
-        - "参加者 (30)"
+        Below are ONLY available when participants panel is opened. 
+        1. "参加者 (30)"
 "PListContainer" ウィンドウ
 "ContentRightPanel" ウィンドウ
 "Zoom ミーティング" ウィンドウ
