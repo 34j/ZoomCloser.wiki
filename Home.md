@@ -1,2 +1,3 @@
 Welcome to the ZoomCloser wiki!
-[Development Documentation](development)
+- [Usage](usage)
+- [Development Documentation](development)
