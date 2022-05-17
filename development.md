@@ -1,5 +1,6 @@
 # Development
 ## Collecting Licenses
+We should make sure that all license text is included in the released app.
 1. Open PowerShell
 2. `dotnet tool install --global dotnet-project-licenses`
 3. `dotnet-project-licenses -i ZoomCloser -u -m`
@@ -11,3 +12,57 @@
 > 1. copy it to readme.md
 > 2. use [dephraiim/translate-readme](github.com/dephraiim/translate-readme) to translate readme.md into English, write it down to readme.en.md.
 > 3. copy translated readme.en.md to readme.md
+## How to get the number of participants from Zoom Meetings window
+inspect.exe can be used to figure out the structure of the Zoom Meetings app.
+- When the window is minimized
+No way to get it.
+
+- When the window is normal or maximized
+
+1. Using System.Windows.Automation (UI Automation)
+---
+"30"
+"" ウィンドウ
+"表示中、参加者パネルを閉じる、30参加者, Alt+U" ボタン
+"" ウィンドウ
+"ミーティング ツール" ウィンドウ
+"ContentLeftPanel" ウィンドウ
+"Zoom ミーティング" ウィンドウ
+"デスクトップ 1" ウィンドウ
+[ No Parent ]
+---
+"表示中、参加者パネルを閉じる、30参加者, Alt+U" ボタン
+"" ウィンドウ
+"ミーティング ツール" ウィンドウ
+"ContentLeftPanel" ウィンドウ
+"Zoom ミーティング" ウィンドウ
+"デスクトップ 1" ウィンドウ
+[ No Parent ]
+---
+Below are ONLY available when participants panel is opened. 
+---
+"参加者 (30)"
+"PListContainer" ウィンドウ
+"ContentRightPanel" ウィンドウ
+"Zoom ミーティング" ウィンドウ
+"デスクトップ 1" ウィンドウ
+[ No Parent ]
+---
+"参加者 (30), 展開されています"
+"" ウィンドウ
+"" ウィンドウ
+"PListContainer" ウィンドウ
+"ContentRightPanel" ウィンドウ
+"Zoom ミーティング" ウィンドウ
+"デスクトップ 1" ウィンドウ
+[ No Parent ]
+
+2. using user32.dll
+Below are ONLY available when participants panel is opened. 
+---
+"参加者 (30)"
+"PListContainer" ウィンドウ
+"ContentRightPanel" ウィンドウ
+"Zoom ミーティング" ウィンドウ
+"デスクトップ 1" ウィンドウ
+[ No Parent ]
