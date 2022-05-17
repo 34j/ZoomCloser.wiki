@@ -15,9 +15,10 @@ We should make sure that all license text is included in the released app.
 > 3. copy translated readme.en.md to readme.md
 
 ## ILMerge
-1. Install [MSBuild.ILMerge.Task](https://www.nuget.org/packages/MSBuild.ILMerge.Task).
-2. Copy %userprofile%/.nuget/packages/msbuild.ilmerge.task/2.0.0-pre501/content/ILMerge.props to ./ZoomCloser
-3. Replace <ILMergeAllowZeroPeKind></ILMergeAllowZeroPeKind> with <ILMergeAllowZeroPeKind>true</ILMergeAllowZeroPeKind>
+The follwing is what the document say, but it doesnt work and throws "Object reference not to set..." error. [Google serach](https://www.google.com/search?q=%22MSBuild.ILMerge.Task%22+%22object+reference+not%22)
+> 1. Install [MSBuild.ILMerge.Task](https://www.nuget.org/packages/MSBuild.ILMerge.Task).
+> 2. Copy %userprofile%/.nuget/packages/msbuild.ilmerge.task/2.0.0-pre501/content/ILMerge.props to ./ZoomCloser
+> 3. Replace <ILMergeAllowZeroPeKind></ILMergeAllowZeroPeKind> with <ILMergeAllowZeroPeKind>True</ILMergeAllowZeroPeKind>
 
 ## How to get the number of participants from Zoom Meetings window
 inspect.exe can be used to figure out the structure of the Zoom Meetings app.
