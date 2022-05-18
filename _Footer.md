@@ -1,1 +1,1 @@
-ZoomCloser.
+[Home](https://github.com/34j/ZoomCloser/wiki)
