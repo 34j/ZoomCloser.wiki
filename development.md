@@ -42,14 +42,40 @@ First adopt `Mahapps.Metro` `ResourceDictionary` then adopt `MetroRadiance.Fork`
 
 ## Dependency Injection
 
-|                 |                     | →Pointless                      |               |
+| →                | →                    | →Pointless                      |               |
 | ---             | ---                 | ---                             | ---           |
 | `Poor Man's DI` |                     | `Convention over Configuration` | Valuable<br>↑ |
-|                 |                     |                                 |               |
-|                 | `Explicit Register` |                                 |               |
+|                 |                　   |                                 | ↑               |
+|                 | `Explicit Register` |                                 | ↑               |
 
 
-Using [Unity.RegistrationByConvention](https://github.com/unitycontainer/unity) to 
+Using [Unity.RegistrationByConvention](https://github.com/unitycontainer/unity) to integrate "Convention over Configuration" DI.
+We want to do this:
+`App.xaml.cs`
+```
+private void OnApplicationStartUp(object sender, StartupEventArgs e)
+{
+    container = new UnityContainer();
+    container.RegisterTypes(AllClasses.FromLoadedAssemblies(), WithMappings.FromMatchingInterface, WithName.Default)
+}
+```
+
+But we are using `Prism.Wpf` and IContainerRegistry does not have `RegisterTypes()` method. Therefore, we do like this.
+
+`App.xaml.cs`
+```
+protected override void RegisterTypes(IContainerRegistry containerRegistry)
+{
+    foreach (var type in AllClasses.FromLoadedAssemblies())
+    {
+        foreach (Type interFace in WithMappings.FromAllInterfaces(type))
+        {
+            containerRegistry.Register(interFace, type, WithName.Default(type));
+        }
+        containerRegistry.Register(type);
+    }
+}
+```
 
 ## Muting Window
 Using [CoreAudio](https://github.com/morphx666/CoreAudio)
