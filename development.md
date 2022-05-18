@@ -42,11 +42,11 @@ First adopt `Mahapps.Metro` `ResourceDictionary` then adopt `MetroRadiance.Fork`
 
 ## Dependency Injection
 
-| →                | →                    | →Pointless                      |               |
+| Simple→                | →                    | →Sophisticated                   |               |
 | ---             | ---                 | ---                             | ---           |
 | `Poor Man's DI` |                     | `Convention over Configuration` | Valuable<br>↑ |
 |                 |                　   |                                 | ↑               |
-|                 | `Explicit Register` |                                 | ↑               |
+|                 | `Explicit Register` |                                 | ↑<br>Pointless               |
 
 
 Using [Unity.RegistrationByConvention](https://github.com/unitycontainer/unity) to integrate "Convention over Configuration" DI.
