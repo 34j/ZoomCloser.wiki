@@ -31,9 +31,9 @@ The follwing is what the [MSBuild.ILMerge.Task](https://www.nuget.org/packages/M
     3. `Could not load assembly from the location '...ZoomCloser.exe'`
 
 ## Binding
-[Bindables.Fody](https://github.com/notanaverageman/Bindables) for DependencyProperty.
-[PropertyChanged.Fody](https://github.com/Fody/PropertyChanged) for INotifyPropertyChanged.
-[Commander.Fody](https://github.com/DamianReeves/Commander.Fody) is no longer maintained...and there seems to be no replacement. [Github search](https://github.com/search?q=icommand+fody). [Singulink.WPF.Data.MethodBinding](https://github.com/Singulink/Singulink.WPF.Data.MethodBinding) or [MvvmCross.Plugin.MethodBinding](https://github.com/MvvmCross/MvvmCross/tree/develop/MvvmCross.Plugins/MethodBinding) (Note: This package is Ms-PL licensed) is the easyest way but this project was originally using .NET Framework and therefore is using DelegateCommand.
+- [Bindables.Fody](https://github.com/notanaverageman/Bindables) for DependencyProperty.
+- [PropertyChanged.Fody](https://github.com/Fody/PropertyChanged) for INotifyPropertyChanged.
+- [Commander.Fody](https://github.com/DamianReeves/Commander.Fody) is no longer maintained...and there seems to be no replacement. [Github search](https://github.com/search?q=icommand+fody). [Singulink.WPF.Data.MethodBinding](https://github.com/Singulink/Singulink.WPF.Data.MethodBinding) or [MvvmCross.Plugin.MethodBinding](https://github.com/MvvmCross/MvvmCross/tree/develop/MvvmCross.Plugins/MethodBinding) (Note: This package is Ms-PL licensed) is the easyest way but this project was originally using .NET Framework and therefore is using DelegateCommand.
 
 ## UI
 Using [`MahApps.Metro`](https://github.com/MahApps/MahApps.Metro) and [`MetroRadiance.Fork`](https://github.com/nishy2000/MetroRadiance.Fork).
@@ -142,6 +142,7 @@ No way to get it.
 [ No Parent ]
 
    2. using user32.dll
+
         Below are ONLY available when participants panel is opened. 
         1. "参加者 (30)"
 "PListContainer" ウィンドウ
