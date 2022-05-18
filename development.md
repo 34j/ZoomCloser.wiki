@@ -4,25 +4,26 @@ We should make sure that all license text is included in the released app.
 1. Open PowerShell
 2. `dotnet tool install --global dotnet-project-licenses`
 3. `dotnet-project-licenses -i ZoomCloser -u -m`
-4. fill blanks of licenses.md
-5. copy it when you build the project.
+4. Fill blanks of licenses.md
+5. Copy it when you build the project.
 
 ## Translating Readme
 1. Edit readme.ja.md since the project author speaks Japanese.
 2. readme.yml will do the following when you `git push origin main`:
-> 1. copy it to readme.md
-> 2. use [dephraiim/translate-readme](github.com/dephraiim/translate-readme) to translate readme.md into English, write it down to readme.en.md.
-> 3. copy translated readme.en.md to readme.md
+    > 1. Copy it to readme.md
+    > 2. Use [dephraiim/translate-readme](github.com/dephraiim/translate-readme) to translate readme.md into English, write it down to readme.en.md.
+    > 3. Copy translated readme.en.md to readme.md
 
 ## ILMerge
 - This project uses [ScreenRecorderLib](https://github.com/sskodje/ScreenRecorderLib), which has unsafe codes. Therefore, we need to use /zeroPeKind option to merge the library.
 
 The follwing is what the [MSBuild.ILMerge.Task](https://www.nuget.org/packages/MSBuild.ILMerge.Task) document say, but it doesn't work and throws "Object reference not to set..." error. [Google serach](https://www.google.com/search?q=%22MSBuild.ILMerge.Task%22+%22object+reference+not%22)
+
     > 1. Install [MSBuild.ILMerge.Task](https://www.nuget.org/packages/MSBuild.ILMerge.Task).
     > 2. Copy %userprofile%/.nuget/packages/msbuild.ilmerge.task/2.0.0-pre501/content/ILMerge.props to ./ZoomCloser
     > 3. Replace <ILMergeAllowZeroPeKind></ILMergeAllowZeroPeKind> with <ILMergeAllowZeroPeKind>True</ILMergeAllowZeroPeKind>
 - This is not working either.
-    > 1. add %userprofile%\.nuget\packages\ilmerge\3.0.41\tools\net452 to %PATH%
+    > 1. Add %userprofile%\.nuget\packages\ilmerge\3.0.41\tools\net452 to %PATH%
     > 2. `ilmerge ZoomCloser.exe *.dll /zeroPeKind /out:Merged.exe`
     > 3. `Could not load assembly from the location '...ZoomCloser.exe'`
 
