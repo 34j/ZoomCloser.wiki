@@ -51,6 +51,8 @@ First adopt `Mahapps.Metro` `ResourceDictionary` then adopt `MetroRadiance.Fork`
 
 Using [Unity.RegistrationByConvention](https://github.com/unitycontainer/unity) to integrate "Convention over Configuration" DI.
 We want to do this:
+
+
 `App.xaml.cs`
 ```
 private void OnApplicationStartUp(object sender, StartupEventArgs e)
