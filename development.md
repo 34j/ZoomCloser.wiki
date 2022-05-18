@@ -15,8 +15,9 @@ We should make sure that all license text is included in the released app.
 > 3. copy translated readme.en.md to readme.md
 
 ## ILMerge
-- This project uses ScreenRecorderLib, which has unsafe codes. Therefore, we need to use zeroPeKind option to merge the library.
-The follwing is what the MSBuild.ILMerge.Task document say, but it doesnt work and throws "Object reference not to set..." error. [Google serach](https://www.google.com/search?q=%22MSBuild.ILMerge.Task%22+%22object+reference+not%22)
+- This project uses [ScreenRecorderLib](https://github.com/sskodje/ScreenRecorderLib), which has unsafe codes. Therefore, we need to use /zeroPeKind option to merge the library.
+
+The follwing is what the [MSBuild.ILMerge.Task](https://www.nuget.org/packages/MSBuild.ILMerge.Task) document say, but it doesn't work and throws "Object reference not to set..." error. [Google serach](https://www.google.com/search?q=%22MSBuild.ILMerge.Task%22+%22object+reference+not%22)
     > 1. Install [MSBuild.ILMerge.Task](https://www.nuget.org/packages/MSBuild.ILMerge.Task).
     > 2. Copy %userprofile%/.nuget/packages/msbuild.ilmerge.task/2.0.0-pre501/content/ILMerge.props to ./ZoomCloser
     > 3. Replace <ILMergeAllowZeroPeKind></ILMergeAllowZeroPeKind> with <ILMergeAllowZeroPeKind>True</ILMergeAllowZeroPeKind>
@@ -32,13 +33,13 @@ First adopt `Mahapps.Metro` `ResourceDictionary` then adopt `MetroRadiance.Fork`
 
 ## Localization
 [Gu.Wpf.Localization](https://github.com/GuOrg/Gu.Localization). Updating `Translator.Cultures` to refresh [LanguageSelector](https://github.com/GuOrg/Gu.Localization#autogeneratelanguages) at `CultureUtils.InitTranslator`.
-
+Using [salarcode/AutoResxTranslator](https://github.com/salarcode/AutoResxTranslator) to translate resx files.
 
 ## Handling Zoom meetings window
-Vanara.PInvoke.User32 for focusing window and so on, and System.Windows.Automation for getting window info.
+[Vanara.PInvoke.User32](https://github.com/dahall/Vanara) for focusing window and so on, and [System.Windows.Automation](https://docs.microsoft.com/en-us/dotnet/api/system.windows.automation?view=windowsdesktop-6.0) for getting window info.
 
 ## How to get the number of participants from Zoom Meetings window
-inspect.exe can be used to figure out the structure of the Zoom Meetings app.
+[inspect.exe](https://docs.microsoft.com/en-us/windows/win32/winauto/inspect-objects) can be used to figure out the structure of the Zoom Meetings app.
 1. When the window is minimized
 No way to get it.
 
