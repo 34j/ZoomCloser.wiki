@@ -42,9 +42,9 @@ First adopt `Mahapps.Metro` `ResourceDictionary` then adopt `MetroRadiance.Fork`
 
 ## Dependency Injection
 
-|                 |                     | →Pointless          |                          |
-| ---             | ---                 | ---                             | Valuable<br>↑ |
-| `Poor Man's DI` |                     | `Convention over Configuration` |               |
+|                 |                     | →Pointless                      |               |
+| ---             | ---                 | ---                             | ---           |
+| `Poor Man's DI` |                     | `Convention over Configuration` | Valuable<br>↑ |
 |                 |                     |                                 |               |
 |                 | `Explicit Register` |                                 |               |
 
