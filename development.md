@@ -95,6 +95,7 @@ Using [salarcode/AutoResxTranslator](https://github.com/salarcode/AutoResxTransl
 ## How to get the number of participants from Zoom Meetings window
 [inspect.exe](https://docs.microsoft.com/en-us/windows/win32/winauto/inspect-objects) can be used to figure out the structure of the Zoom Meetings app.
 1. When the window is minimized
+
 No way to get it.
 
 2. When the window is normal or maximized
