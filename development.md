@@ -18,7 +18,7 @@ We should make sure that all license text is included in the released app.
 ## ILMerge
 - This project uses [ScreenRecorderLib](https://github.com/sskodje/ScreenRecorderLib), which has unsafe codes. Therefore, we need to use /zeroPeKind option to merge the library.
 
-The follwing is what the [MSBuild.ILMerge.Task](https://www.nuget.org/packages/MSBuild.ILMerge.Task) document say, but it doesn't work and throws "Object reference not to set..." error. [Google serach](https://www.google.com/search?q=%22MSBuild.ILMerge.Task%22+%22object+reference+not%22)
+    The follwing is what the [MSBuild.ILMerge.Task](https://www.nuget.org/packages/MSBuild.ILMerge.Task) document say, but it doesn't work and throws "Object reference not to set..." error. [Google serach](https://www.google.com/search?q=%22MSBuild.ILMerge.Task%22+%22object+reference+not%22)
 
     1. Install [MSBuild.ILMerge.Task](https://www.nuget.org/packages/MSBuild.ILMerge.Task).
     2. Copy %userprofile%/.nuget/packages/msbuild.ilmerge.task/2.0.0-pre501/content/ILMerge.props to ./ZoomCloser
