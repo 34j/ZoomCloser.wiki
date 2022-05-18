@@ -40,6 +40,9 @@ Using [`MahApps.Metro`](https://github.com/MahApps/MahApps.Metro) and [`MetroRad
 First adopt `Mahapps.Metro` `ResourceDictionary` then adopt `MetroRadiance.Fork` `ResourceDictionary`, so that for `MahApps`' original controls their `ResourceDictionary` will be adopted and for common controls `MetroRadiance.Fork`'s.
 
 
+# NotifyIcon
+Using [Hardcodet.NotifyIcon.Wpf](https://github.com/hardcodet/wpf-notifyicon).
+
 ## Dependency Injection
 
 | Simple→                | →                    | →Sophisticated                   |               |
