@@ -80,7 +80,7 @@ protected override void RegisterTypes(IContainerRegistry containerRegistry)
 ```
 
 ## Muting Window
-Using [CoreAudio](https://github.com/morphx666/CoreAudio)
+Using [CoreAudio](https://github.com/morphx666/CoreAudio).
 
 ## Localization
 [Gu.Wpf.Localization](https://github.com/GuOrg/Gu.Localization). Updating `Translator.Cultures` to refresh [LanguageSelector](https://github.com/GuOrg/Gu.Localization#autogeneratelanguages) at `CultureUtils.InitTranslator`.
