@@ -25,6 +25,17 @@ The follwing is what the MSBuild.ILMerge.Task document say, but it doesnt work a
     > 2. `ilmerge ZoomCloser.exe *.dll /zeroPeKind /out:Merged.exe`
     > 3. `Could not load assembly from the location '...ZoomCloser.exe'`
 
+## UI
+Using MahApps.Metro and MetroRadiance.Fork.
+First adopt Mahapps.Metro ResourceDictionary then adopt MetroRadiance.Fork ResourceDictionary, so that for MahApps' original controls their ResourceDictionary will be adopted and for common controls MetroRadiance.Fork's.
+
+
+## Localization
+Gu.Wpf.Localization.
+
+
+## Handling Zoom meetings window
+Vanara.PInvoke.User32 for focusing window and so on, and System.Windows.Automation for getting window info.
 
 ## How to get the number of participants from Zoom Meetings window
 inspect.exe can be used to figure out the structure of the Zoom Meetings app.
