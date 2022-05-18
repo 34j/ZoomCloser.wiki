@@ -22,7 +22,7 @@ We should make sure that all license text is included in the released app.
 
     1. Install [MSBuild.ILMerge.Task](https://www.nuget.org/packages/MSBuild.ILMerge.Task).
     2. Copy %userprofile%/.nuget/packages/msbuild.ilmerge.task/2.0.0-pre501/content/ILMerge.props to ./ZoomCloser
-    3. Replace <ILMergeAllowZeroPeKind></ILMergeAllowZeroPeKind> with <ILMergeAllowZeroPeKind>True</ILMergeAllowZeroPeKind>
+    3. Replace `<ILMergeAllowZeroPeKind></ILMergeAllowZeroPeKind>` with `<ILMergeAllowZeroPeKind>True</ILMergeAllowZeroPeKind>`
 
 - This is not working either.
 
