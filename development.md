@@ -26,12 +26,12 @@ The follwing is what the MSBuild.ILMerge.Task document say, but it doesnt work a
     > 3. `Could not load assembly from the location '...ZoomCloser.exe'`
 
 ## UI
-Using MahApps.Metro and MetroRadiance.Fork.
-First adopt Mahapps.Metro ResourceDictionary then adopt MetroRadiance.Fork ResourceDictionary, so that for MahApps' original controls their ResourceDictionary will be adopted and for common controls MetroRadiance.Fork's.
+Using `MahApps.Metro` and `MetroRadiance.Fork`.
+First adopt `Mahapps.Metro` `ResourceDictionary` then adopt `MetroRadiance.Fork` `ResourceDictionary`, so that for `MahApps`' original controls their `ResourceDictionary` will be adopted and for common controls `MetroRadiance.Fork`'s.
 
 
 ## Localization
-Gu.Wpf.Localization.
+[Gu.Wpf.Localization](https://github.com/GuOrg/Gu.Localization). Updating `Translator.Cultures` to refresh [LanguageSelector](https://github.com/GuOrg/Gu.Localization#autogeneratelanguages) at `CultureUtils.InitTranslator`.
 
 
 ## Handling Zoom meetings window
