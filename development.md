@@ -1,6 +1,6 @@
 # Development
 ## Collecting Licenses
-We should make sure that all license text is included in the released app.
+We should make sure that all license text is included in the released app. [tomchavakis/nuget-license](https://github.com/tomchavakis/nuget-license)
 1. Open PowerShell
 2. `dotnet tool install --global dotnet-project-licenses`
 3. `dotnet-project-licenses -i ZoomCloser -u -m`
@@ -12,7 +12,7 @@ We should make sure that all license text is included in the released app.
 2. readme.yml will do the following when you `git push origin main`:
 
     1. Copy it to readme.md
-    2. Use [dephraiim/translate-readme](github.com/dephraiim/translate-readme) to translate readme.md into English, write it down to readme.en.md.
+    2. Use [dephraiim/translate-readme](https://github.com/dephraiim/translate-readme) to translate readme.md into English, write it down to readme.en.md.
     3. Copy translated readme.en.md to readme.md
 
 ## ILMerge
